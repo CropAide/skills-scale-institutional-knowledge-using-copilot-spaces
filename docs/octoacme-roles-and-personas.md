@@ -74,6 +74,19 @@ Project Managers coordinate delivery activities, manage schedules, risks, and co
 - Coordination via project boards and meeting facilitation
 
 ---
+## QA Specialist
+
+- Plans and coordinates testing with developers.
+- Reports defects and works with developers to verify fixes.
+- Works with product managers to check acceptance criteria.
+
+## Designer
+
+- Designs usable experiences based on user needs.
+- Works with product managers to understand requirements.
+- Collaborates with developers to implement and review designs.
+
+---
 
 ## How these personas are used in the exercise
 - Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
